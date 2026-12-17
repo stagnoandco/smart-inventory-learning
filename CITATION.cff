@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: "SMart Inventory LEarning: reader data"
+message: "If you use these files, please cite the books and this repository."
+type: dataset
+authors:
+  - family-names: Stagno
+    given-names: Antonio
+    affiliation: STAGNO&CO SARL
+version: 2.0.0
+date-released: 2026-12-17
+abstract: >-
+  Excel files behind the CycloPlus running case of the two SMart Inventory
+  LEarning books, second edition: the 64 raw-material items with their
+  parameters and targets, and the exercise files of the practice volume.
+  CycloPlus is a constructed company and describes no real company.
+references:
+  - type: book
+    title: "SMart Inventory LEarning in principle: Governing Inventory as a Strategic and Financial Asset"
+    authors:
+      - family-names: Stagno
+        given-names: Antonio
+    publisher:
+      name: STAGNO&CO
+    year: 2026
+    edition: "2"
+    isbn: "978-2-940897-80-3"
+  - type: book
+    title: "SMart Inventory LEarning in practice: Exercises and Worked Solutions on a Single Case"
+    authors:
+      - family-names: Stagno
+        given-names: Antonio
+    publisher:
+      name: STAGNO&CO
+    year: 2026
+    edition: "2"
+    isbn: "978-2-940897-83-4"
